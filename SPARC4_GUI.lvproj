@@ -12,13 +12,13 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Config" Type="Folder">
-			<Item Name="default.cfg" Type="Document" URL="../Config/default.cfg"/>
-			<Item Name="lastFocusTable.cfg" Type="Document" URL="../Config/lastFocusTable.cfg"/>
-			<Item Name="lastsaved.cfg" Type="Document" URL="../Config/lastsaved.cfg"/>
-			<Item Name="lasttemp.cfg" Type="Document" URL="../Config/lasttemp.cfg"/>
-			<Item Name="lastTabAcqType.cfg" Type="Document" URL="../../../../../../observer/sparc4/s4gui/Config/lastTabAcqType.cfg"/>
-			<Item Name="queues.cfg" Type="Document" URL="../../../../../../observer/sparc4/s4gui/Config/queues.cfg"/>
-			<Item Name="socket.cfg" Type="Document" URL="../../../../../../observer/sparc4/COMMAN/socket.cfg"/>
+			<Item Name="queues.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/queues.cfg"/>
+			<Item Name="socket.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/COMMAN/socket.cfg"/>
+			<Item Name="lastTabAcqType.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastTabAcqType.cfg"/>
+			<Item Name="lastsaved.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastsaved.cfg"/>
+			<Item Name="default.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/default.cfg"/>
+			<Item Name="lastFocusTable.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastFocusTable.cfg"/>
+			<Item Name="lasttemp.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lasttemp.cfg"/>
 		</Item>
 		<Item Name="LOG files" Type="Folder"/>
 		<Item Name="Msg VIs" Type="Folder">
@@ -200,6 +200,7 @@
 				<Item Name="VISA Configure Serial Port" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Configure Serial Port"/>
 				<Item Name="VISA Configure Serial Port (Instr).vi" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Configure Serial Port (Instr).vi"/>
 				<Item Name="LVDateTimeRec.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVDateTimeRec.ctl"/>
+				<Item Name="VISA Configure Serial Port (Serial Instr).vi" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Configure Serial Port (Serial Instr).vi"/>
 			</Item>
 			<Item Name="LoadCommParam.vi" Type="VI" URL="../LoadCommParam.vi"/>
 		</Item>
