@@ -12,13 +12,13 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Config" Type="Folder">
-			<Item Name="queues.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/queues.cfg"/>
-			<Item Name="socket.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/COMMAN/socket.cfg"/>
-			<Item Name="lastTabAcqType.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastTabAcqType.cfg"/>
-			<Item Name="lastsaved.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastsaved.cfg"/>
 			<Item Name="default.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/default.cfg"/>
 			<Item Name="lastFocusTable.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastFocusTable.cfg"/>
+			<Item Name="lastsaved.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastsaved.cfg"/>
+			<Item Name="lastTabAcqType.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lastTabAcqType.cfg"/>
 			<Item Name="lasttemp.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/lasttemp.cfg"/>
+			<Item Name="queues.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/s4gui/Config/queues.cfg"/>
+			<Item Name="socket.cfg" Type="Document" URL="../../../../../../../../observer/sparc4/COMMAN/socket.cfg"/>
 		</Item>
 		<Item Name="LOG files" Type="Folder"/>
 		<Item Name="Msg VIs" Type="Folder">
@@ -297,7 +297,7 @@
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{3746E8ED-76B3-4BA2-AE52-1EDB3C3BC379}</Property>
-				<Property Name="Bld_version.build" Type="Int">57</Property>
+				<Property Name="Bld_version.build" Type="Int">64</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">s4gui.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/S4GUI/s4gui.exe</Property>
@@ -315,7 +315,7 @@
 				<Property Name="Destination[3].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">4</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/sagui2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{C2F1BFFA-32FC-4B01-8CD3-EEDD05FDB8C4}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{F06AB054-4FC4-41C8-9D69-BBB5FC64AB1D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/S4GUI.vi</Property>
@@ -495,7 +495,7 @@
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{A7E5BD1A-959F-4F59-B4CC-43DC468EB447}</Property>
-				<Property Name="Bld_version.build" Type="Int">15</Property>
+				<Property Name="Bld_version.build" Type="Int">17</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">GuiderSetup.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/GuiderSetup/GuiderSetup.exe</Property>
